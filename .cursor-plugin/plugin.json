@@ -1,0 +1,37 @@
+{
+  "name": "mcp-app-store-app-details",
+  "displayName": "App Store App Details",
+  "version": "1.0.0",
+  "description": "MCP server for App Store App Details: ratings, price, version, and developer links for iOS apps.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com"
+  },
+  "homepage": "https://mambabuilt.com",
+  "repository": "https://github.com/mambalabsdev/mcp-app-store-app-details",
+  "license": "MIT",
+  "category": "productivity",
+  "tags": [
+    "app-store",
+    "ios",
+    "apple",
+    "apps",
+    "app-store-optimization",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "app-store",
+    "ios",
+    "apple",
+    "apps",
+    "app-store-optimization",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "mcpServers": ".mcp.json"
+}

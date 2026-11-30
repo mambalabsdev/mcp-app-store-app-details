@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mamba-app-store-app-details": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-app-store-app-details"
+      ],
+      "env": {
+        "APIFY_TOKEN": "your-apify-token"
+      }
+    }
+  }
+}
