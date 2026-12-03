@@ -1,7 +1,7 @@
 {
   "manifest_version": "0.3",
   "name": "mcp-app-store-app-details",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for App Store App Details: ratings, price, version, and developer links for iOS apps.",
   "author": {
     "name": "Mamba Labs"
