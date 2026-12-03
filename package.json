@@ -1,6 +1,6 @@
 {
   "name": "@mambalabsdev/mcp-app-store-app-details",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "MCP server for App Store App Details: ratings, price, version, and developer links for iOS apps.",
   "type": "module",
   "bin": {
