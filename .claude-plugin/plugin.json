@@ -1,0 +1,50 @@
+{
+  "name": "mamba-app-store-app-details",
+  "displayName": "App Store App Details",
+  "version": "1.0.3",
+  "description": "MCP server for App Store App Details: ratings, price, version, and developer links for iOS apps.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/app-store-app-details",
+  "repository": "https://github.com/mambalabsdev/mcp-app-store-app-details",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "app-store",
+    "ios",
+    "apple",
+    "apps",
+    "app-store-optimization",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/app-store-app-details",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-app-store-app-details/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-app-store-app-details": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-app-store-app-details@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
