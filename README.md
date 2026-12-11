@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs App Store App Details actor on Apify. iOS App Store apps as rows.
 
+![App Store App Details output sample](docs/screenshots/app-store-app-details.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
