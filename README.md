@@ -82,6 +82,8 @@ Every buyer facing input of the actor. Omitted inputs take the actor's own defau
 | `max_apps_per_developer` | number | no | Apps to return for each developer. Default 20, maximum 200. |
 | `max_results_per_search` | number | no | Apps to return for each search term, in Apple's order. Default 20, maximum 200. |
 | `include_description` | boolean | no | true (default) or false. false leaves the long description empty to keep rows small. The price is the same. |
+| `track_changes` | boolean | no | true or false (default). true keeps each app's last score, ratings count, and version in a key-value store in your own Apify account, so the next run with the same state_key fills previous_version, score_change, ratings_count_change, and first_seen_at. Schedule the run to watch apps. |
+| `state_key` | string | no | Optional. Name of the history, so separate schedules keep separate histories. Letters, digits, and dashes. Default default. |
 | `max_charge_usd` | number | no | Optional. The run stops before a charge that would pass this amount. Summary rows are always returned. |
 
 ## Pricing
